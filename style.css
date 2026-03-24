@@ -1,0 +1,138 @@
+@import url(newsletter-sign-up-with-success-message-main/assets/fonts/Roboto-Bold.ttf);
+@import url(newsletter-sign-up-with-success-message-main/assets/fonts/Roboto-Regular.ttf);
+
+:root {
+    --Red: hsl(4, 100%, 67%);
+--Blue-800: hsl(234, 29%, 20%);
+--Blue-700: hsl(235, 18%, 26%);
+--Grey: hsl(0, 0%,58%);
+--White: hsl(0, 0%, 100%);
+}
+
+body {
+    font-family: "roboto", sans-serif ;
+    font-size: 16px;
+    background: var(--Blue-800);
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container {
+    max-width:500px ;
+    width: 100%;
+    max-height: 340px;
+    height: 100%;
+    background-color: var(--White);
+    padding: 15px;
+    display: flex;
+    border-radius: 20px;
+}
+
+.fundo-des {
+    width: 45%;
+    display: block;
+}
+
+.fundo-mobile{
+     display: none;
+}
+
+button {
+    padding: 0px;
+    background-color: var(--Blue-700);
+    color: var(--White);
+    border-radius: 10px;
+    cursor: pointer;
+     width: 95%;
+    height: 40px;
+    border: none;
+}
+
+button:hover {
+    background: linear-gradient(to right, #fe5574,#ff6841
+    );
+}
+
+.erro{
+    color: var(--Red);
+    font-size: 12px;
+     margin-top: 4px;
+     background-color: var(--Red);
+     border: 1px solid red;
+}
+
+.certo {
+    width: 5%;
+}
+
+.img-text {
+    display: flex;
+    font-size: 10px;
+    gap: 5px;
+}
+
+p{
+  font-size: 10px;
+  font-weight:400 ;
+}
+
+h1{
+    font-weight: 700;
+}
+
+input[type="email"]{
+    padding: 0;
+    border-radius: 5px;
+    border: 1px solid var(--Blue-800);
+    width: 90%;
+    height: 40px;
+    padding-left: 15px;
+}
+
+fieldset {
+    border: none;
+}
+
+/*<!-- Success message start -->*/
+
+.suceso {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--White);
+    width: 250px;
+    height: 250px;
+    padding: 30px;
+    border-radius: 30px;
+    color: var(--Blue-800);
+}
+
+.certo-2 {
+    width: 20%;
+    background: linear-gradient(to right, #fe5574,#ff6841
+    );
+    border-radius: 50%;
+}
+
+
+@media screen and (max-width:412px) {
+   .container {
+    flex-direction: column-reverse;
+    width: 90%;
+    padding: 20px 0px;
+    margin-top: 10px;
+   }
+  .fundo-des {
+    display: none;
+  }
+  .fundo-mobile{
+    display: block;
+    width: 100%;
+  }
+ .join,h1,.img-text {
+    padding-left: 15px;
+ }
+ 
+}
